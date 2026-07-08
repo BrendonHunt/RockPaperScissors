@@ -4,7 +4,7 @@ function getcomputerchoice()  {
   if (computerchoice>=0 && computerchoice<=0.333) {
     return "rock";
   } 
-  else if (computerChoice > 0.333 && computerChoice <= 0.666) {
+  else if (computerchoice > 0.333 && computerchoice <= 0.666) {
         return "paper";
   } 
   else {
@@ -21,14 +21,15 @@ function gethumanchoice() {
 }
 
 /* declare variables to keep score*/
-let humanscore = 0
-let computerscore = 0
-let rounds = 0
+let humanscore = 0;
+let computerscore = 0;
+let rounds = 0;
 
 
 
 /* math.random : if result less than 0.333 = rock, >=0.333<=0.666=paper,<=0.667<=1 =scissors*/
-function playgame () {
+function playgame () 
+{
     const humanchoice = gethumanchoice();
     const computerchoice = getcomputerchoice(); 
     console.log("you Chose: " + humanchoice);
@@ -36,10 +37,11 @@ function playgame () {
 
     if (humanchoice === computerchoice) {
         console.log ("It's a tie!");
+    }
     if (humanchoice === "rock" && computerchoice === "scissors") 
         {console.log("You win! Rock beats Scissors.");  
             humanscore++;
-        }
+    }
     if (humanchoice === "paper" && computerchoice === "rock") {
         console.log("You win! Paper beats Rock.");
         humanscore++;
@@ -47,6 +49,7 @@ function playgame () {
     if(humanchoice === "scissors" && computerchoice === "paper") {
         console.log("You win! Scissors beats Paper.");
         humanscore++;
+    }
     if (computerchoice === "rock" && humanchoice === "scissors") {
         console.log("You lose! Rock beats Scissors.");
         computerscore++;
@@ -56,9 +59,9 @@ function playgame () {
         computerscore++;
     }   
     if(computerchoice === "scissors" && humanchoice === "paper") {
+        console.log("You lose! Scissors beats Paper.");
+        computerscore++;
+    }  
 }
-
-/* playround - print winner/loser - increment human or computer score* - while rounds <=5/
-
-
+playgame();
 
